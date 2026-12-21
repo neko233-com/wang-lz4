@@ -1,5 +1,7 @@
 # wang-lz4
 
+English | [简体中文](README-CN.md)
+
 Pure Wang LZ4 raw block codec:
 
 - `Compress(data: bytes) -> bytes` / `CompressHex(hex) -> string`
